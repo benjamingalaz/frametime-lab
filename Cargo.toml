@@ -1,0 +1,9 @@
+[package]
+name = "frametime-lab"
+version = "0.1.0"
+edition = "2021"
+description = "Find the stutter your FPS average hides"
+license = "MIT"
+repository = "https://github.com/benjamingalaz/frametime-lab"
+
+[dependencies]
